@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>K1tKatKathe - Mis Enlaces</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Press+Start+2P&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+    <style>
+        body {
+            background-image: url(https://media.discordapp.net/attachments/1431014537347203152/1457372103421595891/fondito.png?ex=695bc30a&is=695a718a&hm=f603e6a9ce0c4c4d17b27277d11a2e3a0cbd9e70215f5722eca6e80522be2517&=&format=webp&quality=lossless&width=896&height=473);
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            font-family: 'Inter', sans-serif;
+            margin: 0;
+            overflow-x: hidden;
+        }
+
+        .main-container {
+            background-color: rgba(0, 0, 0, 0.7);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .pixel-font {
+            font-family: 'Press Start 2P', cursive;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+            font-size: 1.1rem;
+        }
+
+        .link-button {
+            transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 100%;
+            padding: 0.9rem;
+            border-radius: 0.75rem;
+            font-weight: 700;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .link-button:hover {
+            transform: translateY(-2px);
+            filter: brightness(1.1);
+            box-shadow: 0 8px 15px rgba(0, 0, 0, 0.4);
+        }
+
+        .donation-corner {
+            position: fixed;
+            bottom: 25px;
+            right: 25px;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            z-index: 100;
+        }
+
+        .floating-donate {
+            width: 55px;
+            height: 55px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.5rem;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.6);
+            transition: all 0.4s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .floating-donate:hover {
+            width: 170px;
+            border-radius: 30px;
+        }
+
+        .floating-donate .label {
+            display: none;
+            margin-left: 10px;
+            font-size: 0.85rem;
+            font-weight: 800;
+            white-space: nowrap;
+        }
+
+        .floating-donate:hover .label {
+            display: inline;
+        }
+
+        .bg-kofi { background-color: #29abe0; }
+        .bg-streamlabs { background-color: #31e1c2; }
+        .bg-paypal { background-color: #0070BA; }
+        
+        /* Animación suave para el logo de Neon Store */
+        .neon-logo {
+            filter: drop-shadow(0 0 2px rgba(0, 255, 170, 0.5));
+        }
+    </style>
+</head>
+<body class="text-white">
+
+    <div class="min-h-screen flex flex-col items-center justify-center p-6 pb-24">
+
+        <div class="main-container w-full max-w-md mx-auto rounded-3xl shadow-2xl p-8 border border-white/5">
+
+            <header class="text-center">
+                <div class="mb-4">
+                    <img 
+                        src="https://d209nv3nexrgbg.cloudfront.net/media/users_app/blob_pGSTfGE" 
+                        alt="Cielo Katherine Perfil" 
+                        class="w-32 h-32 rounded-full mx-auto border-4 border-white/10 shadow-lg object-cover"
+                    >
+                </div>
+                <h1 class="pixel-font text-pink-300 mb-1 tracking-tighter">K1TKATKATHE</h1>
+                <p class="text-gray-400 text-sm font-medium tracking-wide mb-4">Cielo Katherine</p>
+
+                <div class="space-y-1 py-2 border-t border-white/10">
+                    <p class="text-sm font-semibold text-white">
+                        Streamer, gamer y creadora de contenido 💜
+                    </p>
+                    <p class="text-xs text-white/80">
+                        • Fortnite • Valorant • Clips • Streams CASI diarios 🎮
+                    </p>
+                </div>
+            </header>
+
+            <main class="mt-6 space-y-4">
+                
+                <!-- Instagram Cielo (Personal) -->
+                <a href="https://www.instagram.com/cielo_katherine" target="_blank" class="link-button bg-gradient-to-r from-[#833ab4] via-[#fd1d1d] to-[#fcb045] opacity-90">
+                    <i class="fab fa-instagram w-6 mr-3"></i>
+                    <span>Instagram (Cielo)</span>
+                </a>
+
+                <!-- Instagram K1tKat (Vtuber) -->
+                <a href="https://www.instagram.com/k1tkatkathe/" target="_blank" class="link-button bg-gradient-to-r from-pink-500 to-purple-600 opacity-90">
+                    <i class="fab fa-instagram w-6 mr-3"></i>
+                    <span>Instagram (K1tKat)</span>
+                </a>
+
+                <!-- TikTok Personal (Cielo) -->
+                <a href="https://www.tiktok.com/@cielo_katherine" target="_blank" class="link-button bg-black border border-white/20">
+                    <i class="fab fa-tiktok w-6 mr-3"></i>
+                    <span>TikTok (Cielo)</span>
+                </a>
+
+                <!-- TikTok K1tKat (Vtuber) -->
+                <a href="https://www.tiktok.com/@k1tkatkathe" target="_blank" class="link-button bg-black border border-white/20">
+                    <i class="fab fa-tiktok w-6 mr-3"></i>
+                    <span>TikTok (K1tKat)</span>
+                </a>
+
+                <!-- Twitch -->
+                <a href="https://www.twitch.tv/k1tkatkathe" target="_blank" class="link-button bg-[#9146FF]/90">
+                    <i class="fab fa-twitch w-6 mr-3"></i>
+                    <span>Twitch</span>
+                </a>
+
+                <!-- YouTube -->
+                <a href="https://www.youtube.com/@K1tKatKathe" target="_blank" class="link-button bg-[#FF0000]/90">
+                    <i class="fab fa-youtube w-6 mr-3"></i>
+                    <span>YouTube</span>
+                </a>
+
+                <!-- Discord -->
+                <a href="https://discord.gg/cf4PkBpqbK" target="_blank" class="link-button bg-[#5865F2]/90">
+                    <i class="fab fa-discord w-6 mr-3"></i>
+                    <span>Discord</span>
+                </a>
+
+                <!-- Twitter / X -->
+                <a href="https://www.x.com/CielKatherine" target="_blank" class="link-button bg-[#1DA1F2]/90">
+                    <i class="fa-brands fa-x-twitter w-6 mr-3"></i>
+                    <span>Twitter / X</span>
+                </a>
+
+                <!-- NEON STORE (Botón Estático con Logo Actualizado) -->
+                <a href="https://mns-neonstore.com/" target="_blank" class="link-button bg-gray-900 border border-[#00ffaa]/40 hover:border-[#00ffaa]">
+                    <img src="https://i.postimg.cc/TYrCdSGg/neonstorepng3d-Photoroom.png" alt="Neon Store Logo" class="w-8 h-8 mr-3 object-contain neon-logo">
+                    <span class="text-[#00ffaa]">Neon Store</span>
+                </a>
+
+            </main>
+        </div>
+
+        <footer class="text-center mt-10">
+            <p class="text-white/30 text-xs tracking-widest uppercase">✨ K1tKatKathe ✨</p>
+        </footer>
+
+    </div>
+
+    <!-- Botones de donación flotantes -->
+    <div class="donation-corner">
+        <a href="https://ko-fi.com/k1tkatkathe" target="_blank" class="floating-donate bg-kofi" title="Ko-fi">
+            <i class="fas fa-mug-hot"></i>
+            <span class="label">Apoyar en Ko-fi</span>
+        </a>
+        <a href="https://streamlabs.com/cielo_katherine/tip" target="_blank" class="floating-donate bg-streamlabs" title="Donar">
+            <i class="fas fa-heart"></i>
+            <span class="label">Enviar Propina</span>
+        </a>
+        <a href="https://www.paypal.com/paypalme/LCKatherine" target="_blank" class="floating-donate bg-paypal" title="PayPal">
+            <i class="fab fa-paypal"></i>
+            <span class="label">PayPal</span>
+        </a>
+    </div>
+
+</body>
+</html>
